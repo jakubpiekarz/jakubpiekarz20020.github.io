@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz na stanowisko IT</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .glowna_ramka {
+            width: 550px;
+            border: 2px solid black;
+            margin: 20px auto;
+            background-color: whitesmoke;
+        }
+
+        .gora {
+            padding: 15px 20px;
+            border-bottom: 1px solid black;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            text-decoration: underline;
+            font-weight: normal;
+        }
+
+        .dane_osobowe label {
+            display: inline-block;
+            width: 110px;
+            margin-bottom: 8px;
+        }
+
+        .dane_osobowe input {
+            width: 220px;
+            border: 1px solid black;
+            padding: 3px;
+        }
+
+        .kompetencje_tytul {
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            padding: 10px;
+            border-bottom: 1px solid black;
+            background-color: gainsboro;
+        }
+
+        .pytanie {
+            padding: 10px 15px;
+            border-bottom: 1px solid black;
+            overflow: hidden;
+        }
+
+        .pytanie_tekst {
+            float: left;
+        }
+
+        .pytanie_opcje {
+            float: right;
+        }
+
+        .uwaga {
+            padding: 8px 15px;
+            font-size: 13px;
+            font-style: italic;
+            border-bottom: 1px solid black;
+        }
+
+        .dolna_sekcja {
+            padding: 20px;
+        }
+
+        .ramka_wewnetrzna {
+            width: 380px;
+            margin: 0 auto;
+            border: 1px solid black;
+            background-color: white;
+        }
+
+        .dojazd_box {
+            text-align: center;
+            padding: 12px;
+            border-bottom: 1px solid black;
+        }
+
+        .czerwony_napis {
+            color: red;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        select {
+            padding: 4px 12px;
+            border: 1px solid black;
+            font-size: 15px;
+        }
+
+        .doswiadczenie_box {
+            padding: 12px;
+            border-bottom: 1px solid black;
+        }
+
+        textarea {
+            width: 96%;
+            height: 120px;
+            margin-top: 8px;
+            border: 1px solid black;
+            resize: none;
+        }
+
+        .pesel_box {
+            padding: 12px;
+        }
+
+        .pesel_box input {
+            width: 240px;
+            border: 1px solid black;
+            padding: 3px;
+            margin-left: 10px;
+        }
+
+        .przycisk_box {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 6px 20px;
+            border: 1px solid black;
+            background-color: lightgray;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .podpis {
+            width: 550px;
+            margin: 5px auto;
+            text-align: right;
+            font-style: italic;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glowna_ramka">
+        <form action="#" method="post">
+            
+            <div class="gora">
+                <h2>Formularz na stanowisko IT:</h2>
+                <div class="dane_osobowe">
+                    <label for="imie">Imię</label>
+                    <input type="text" id="imie" name="imie" required><br>
+
+                    <label for="nazwisko">Nazwisko</label>
+                    <input type="text" id="nazwisko" name="nazwisko" required><br>
+
+                    <label for="telefon">Nr. telefonu</label>
+                    <input type="tel" id="telefon" name="telefon" required>
+                </div>
+            </div>
+
+            <div class="kompetencje_tytul">
+                KOMPETENCJE:
+            </div>
+
+            <div class="pytanie">
+                <span class="pytanie_tekst">Czy umiesz programować?</span>
+                <span class="pytanie_opcje">
+                    <input type="radio" id="prog_tak" name="programowanie" value="tak" required>
+                    <label for="prog_tak">TAK</label>
+                    <input type="radio" id="prog_nie" name="programowanie" value="nie">
+                    <label for="prog_nie">NIE</label>
+                </span>
+            </div>
+
+            <div class="pytanie">
+                <span class="pytanie_tekst">Czy umiesz serwisować sprzęt komputerowy?</span>
+                <span class="pytanie_opcje">
+                    <input type="radio" id="serwis_tak" name="serwis" value="tak" required>
+                    <label for="serwis_tak">TAK</label>
+                    <input type="radio" id="serwis_nie" name="serwis" value="nie">
+                    <label for="serwis_nie">NIE</label>
+                </span>
+            </div>
+
+            <div class="pytanie">
+                <span class="pytanie_tekst">Czy znasz angielski na poziomie komunikatywnym?</span>
+                <span class="pytanie_opcje">
+                    <input type="radio" id="ang_tak" name="angielski" value="tak" required>
+                    <label for="ang_tak">TAK</label>
+                    <input type="radio" id="ang_nie" name="angielski" value="nie">
+                    <label for="ang_nie">NIE</label>
+                </span>
+            </div>
+
+            <div class="uwaga">
+                *zaznacz odpowiedź znakiem „V”
+            </div>
+
+            <div class="dolna_sekcja">
+                <div class="ramka_wewnetrzna">
+                    
+                    <div class="dojazd_box">
+                        <div class="czerwony_napis">Podaj środek dojazdu do pracy</div>
+                        <select name="dojazd">
+                            <option value="pociag" selected>Pociąg</option>
+                            <option value="autobus">Autobus</option>
+                            <option value="samochod">Samochód</option>
+                            <option value="rower">Rower</option>
+                            <option value="pieszo">Pieszo</option>
+                        </select>
+                    </div>
+
+                    <div class="doswiadczenie_box">
+                        <label for="doswiadczenie">Wypisz swoje poprzednie doświadczenia z branżą:</label><br>
+                        <textarea id="doswiadczenie" name="doswiadczenie"></textarea>
+                    </div>
+
+                    <div class="pesel_box">
+                        <label for="pesel">PESEL</label>
+                        <input type="text" id="pesel" name="pesel" maxlength="11" required>
+                    </div>
+
+                </div>
+
+                <div class="przycisk_box">
+                    <button type="submit">Wyślij formularz</button>
+                </div>
+            </div>
+
+        </form>
+    </div>
+
+    <div class="podpis">
+        Jakub Piekarz 2g2
+    </div>
+
+</body>
+</html>
